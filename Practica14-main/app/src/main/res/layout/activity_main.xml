@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#202124"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="end|bottom"
+        android:text="@string/zero"
+        android:textColor="#FFFFFF"
+        android:textSize="60sp"
+        android:paddingBottom="20dp"/>
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*">
+
+        <TableRow>
+            <Button android:id="@+id/btnAC" android:text="@string/ac" style="@style/CalcBtn.Grey"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btnDiv" android:text="@string/divide" style="@style/CalcBtn.BlueText"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btnMult" android:text="@string/star" style="@style/CalcBtn.BlueText"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btnDel" android:text="@string/delete" style="@style/CalcBtn.BlueText"
+                tools:ignore="VisualLintButtonSize" />
+        </TableRow>
+
+        <TableRow android:layout_marginTop="10dp">
+            <Button android:id="@+id/btn7" android:text="@string/_7" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btn8" android:text="@string/_8" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btn9" android:text="@string/_9" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btnSub" android:text="@string/minus" style="@style/CalcBtn.BlueText"
+                tools:ignore="VisualLintButtonSize" />
+        </TableRow>
+
+        <TableRow android:layout_marginTop="10dp">
+            <Button android:id="@+id/btn4" android:text="@string/_4" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btn5" android:text="@string/_5" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btn6" android:text="@string/_6" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btnAdd" android:text="@string/plus" style="@style/CalcBtn.BlueText"
+                tools:ignore="VisualLintButtonSize" />
+        </TableRow>
+
+        <TableRow android:layout_marginTop="10dp">
+            <Button android:id="@+id/btn1" android:text="@string/_1" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btn2" android:text="@string/_2" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btn3" android:text="@string/_3" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <Button android:id="@+id/btnEq" android:text="@string/ravno" style="@style/CalcBtn.Blue"
+                tools:ignore="VisualLintButtonSize" />
+        </TableRow>
+
+        <TableRow android:layout_marginTop="10dp">
+            <Button android:id="@+id/btnPercent" android:text="@string/procent" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+
+            <Button
+                android:id="@+id/btn0"
+                style="@style/CalcBtn"
+                android:text="@string/_0"
+                tools:ignore="DuplicateSpeakableTextCheck,VisualLintButtonSize" />
+            <Button android:id="@+id/btnDot" android:text="@string/period" style="@style/CalcBtn"
+                tools:ignore="VisualLintButtonSize" />
+            <View android:layout_height="0dp"/>
+        </TableRow>
+
+    </TableLayout>
+</LinearLayout>
